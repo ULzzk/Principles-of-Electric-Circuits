@@ -11,7 +11,6 @@
 - **复习资料（Review Materials）**：课程知识点梳理、重点公式、常见题型及解题方法。
 - **模拟试卷（Mock Exams）**：结合课程教学内容及考试题型整理的模拟试题。
 - **答案与解析（Solutions）**：对应试题的参考答案、详细计算过程及相关电路图。
-- **期末试题回忆版（Reconstructed Final Exam）**：根据个人考试回忆重新整理的试题及参考解析，非官方原卷。
 
 ### 知识点覆盖
 
@@ -56,7 +55,6 @@ This repository collects and shares revision materials, topic summaries, mock ex
 - **Review Materials:** Key concepts, essential formulas, common problem types, and solution methods.
 - **Mock Exams:** Practice papers based on the course content and examination format.
 - **Solutions:** Reference answers, detailed calculations, and relevant circuit diagrams.
-- **Reconstructed Final Exam:** Questions reconstructed from personal recollection, accompanied by reference solutions. This is not an official examination paper.
 
 ### Topics Covered
 
