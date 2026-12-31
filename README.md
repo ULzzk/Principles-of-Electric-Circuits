@@ -28,7 +28,13 @@
 
 ### 使用说明
 
-**复习入口：** 将资料下载至本地后，直接使用浏览器打开「逐章精讲」文件夹中的 `电路原理_离线精讲.html` 即可开始复习。
+**复习入口（推荐）：**
+
+1. 在仓库页面点击 **Code → Download ZIP**，下载整个仓库。
+2. 将 ZIP 完整解压到本地，保留原有文件夹结构。
+3. 用浏览器打开「逐章精讲」文件夹中的 `电路原理_离线精讲.html`，即可离线复习。不要只下载 HTML 文件，否则配图可能无法显示。
+
+原课件、作业等未随仓库提供的资料，在 HTML 中以灰色来源标记保留名称及页码，供查找出处；如需原件，请通过课程官方渠道获取。
 
 建议结合课程教材及课堂笔记进行复习，并在独立完成模拟试题后查阅对应的答案与解析。
 
@@ -72,7 +78,13 @@ This repository collects and shares revision materials, topic summaries, mock ex
 
 ### How to Use
 
-**Start reviewing:** Download the materials to your computer and open `电路原理_离线精讲.html` in the `逐章精讲` (Chapter-by-Chapter Review) folder using your web browser.
+**Start reviewing (recommended):**
+
+1. On the repository page, select **Code → Download ZIP** to download the entire repository.
+2. Extract the complete ZIP archive on your computer, keeping its folder structure intact.
+3. Open `电路原理_离线精讲.html` in the `逐章精讲` (Chapter-by-Chapter Review) folder with your web browser. Do not download the HTML file alone, as diagrams may be missing.
+
+Original lecture slides, assignments, and other materials not included in the repository are retained as gray source labels with names and page numbers in the HTML. Obtain the original files through official course channels if needed.
 
 Use these materials alongside the course textbook and lecture notes. Attempt the mock exams independently before consulting the corresponding answers and worked solutions.
 
